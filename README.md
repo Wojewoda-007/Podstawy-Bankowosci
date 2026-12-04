@@ -5,7 +5,7 @@
 Podstawy bankowości [click here](Podstawy-Bankowości-i-Mechanizmy-Polityki-Monetarnej-MaxStudy.pdf)
 
 ### 12.4.2026
-Notatki 1 [click here](ekonomia1.pdf)
+Notatki 1 [click here](Ekonomia1.pdf)
 
 
 ## Materiały dodatkowe:
